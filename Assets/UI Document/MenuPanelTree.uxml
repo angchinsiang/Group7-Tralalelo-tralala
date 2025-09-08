@@ -1,0 +1,11 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Document/USS1.uss?fileID=7433441132597879392&amp;guid=4f0ce9f78f6e85441a12a16588084d8b&amp;type=3#USS1" />
+    <ui:VisualElement name="Menu" class="styleClassName" style="flex-grow: 1;">
+        <ui:VisualElement style="flex-grow: 1; -unity-background-image-tint-color: rgb(255, 255, 255); background-color: rgba(0, 0, 0, 0.67); background-image: none;">
+            <ui:Label tabindex="-1" text="Menu" parse-escape-sequences="true" display-tooltip-when-elided="true" name="Menu" style="font-size: 100px; -unity-font-style: bold; color: rgb(255, 255, 255); -unity-text-align: middle-center; height: 162px; text-overflow: clip;" />
+            <ui:Label tabindex="-1" text="**Pull the pin&#10;&#10;**Aim the nozzle at the base of the fire&#10;&#10;**Squeeze the handle&#10;&#10;**Sweep from side to side&#10;" parse-escape-sequences="true" display-tooltip-when-elided="true" style="height: 408px; width: 1755px; top: 212px; font-size: 44px; color: rgb(255, 255, 255); -unity-font-style: bold; left: 166px;" />
+            <ui:Label tabindex="-1" text="Welcome to our VR Fire Extinguisher Training!&#10;Before you approach the fire, you need to learn the PASS method:&#10;" parse-escape-sequences="true" display-tooltip-when-elided="true" name="Instruction1" style="top: -387px; height: 300px; width: 1717px; font-size: 48px; -unity-font-style: bold; color: rgb(255, 255, 255); left: 95px;" />
+            <ui:Label tabindex="-1" text="Practice to put out the fire, or Start the game by pressing &quot;Start Game&quot;." parse-escape-sequences="true" display-tooltip-when-elided="true" style="font-size: 50px; color: rgb(255, 255, 255); -unity-font-style: normal; height: 83px; width: 1708px; left: 87px;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
