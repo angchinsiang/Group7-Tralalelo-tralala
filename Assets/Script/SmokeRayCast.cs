@@ -7,6 +7,7 @@ public class SmokeRayCast : MonoBehaviour
     public Flame flameScripts;
     public Transform smokePoint;
     
+    
     // Start is called before the first frame update
     void Start()
     {
